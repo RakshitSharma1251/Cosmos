@@ -1,0 +1,10 @@
+venv/
+build/
+dist/
+*.dmg
+__pycache__/
+*.pyc
+.DS_Store
+history.json
+searches.json
+session.json
